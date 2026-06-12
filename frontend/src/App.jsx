@@ -24,12 +24,12 @@ function App() {
       )}
 
       {page === "setup" && (
-        <SetupPage
-          classifier={classifier}
-          companyData={companyData}
-          setCompanyData={setCompanyData}
-          setPage={setPage}
-        />
+       <SetupPage
+       classifier={classifier}
+       companyData={companyData}
+       setCompanyData={setCompanyData}
+       setPage={setPage}
+     />
       )}
 
       {page === "chat" && (

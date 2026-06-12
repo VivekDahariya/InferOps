@@ -23,7 +23,14 @@ function SetupPage({
     <div className="min-h-screen bg-slate-950 text-white flex items-center justify-center px-6">
       <div className="w-full max-w-3xl bg-slate-900 border border-slate-800 rounded-3xl p-8">
   
-        <h1 className="text-4xl font-bold mb-2">
+      <button
+  onClick={() => setPage("landing")}
+  className="mb-6 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700"
+>
+  ← Change Engine
+</button>
+
+<h1 className="text-4xl font-bold mb-2">
           {classifier === "gemini"
             ? "AI Classifier"
             : "InferOps Engine"}
