@@ -27,7 +27,7 @@ function ChatPage({
 
     try {
       const res = await fetch(
-        "http://localhost:8000/classify",
+        "https://inferops-5kni.onrender.com/classify",
         {
           method: "POST",
           headers: {
